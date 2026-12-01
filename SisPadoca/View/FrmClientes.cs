@@ -14,6 +14,8 @@ namespace SisPadoca.View
         public FrmClientes()
         {
             InitializeComponent();
+            BtnSalvar.Enabled = false;
+            HabilitarCampos(false);
             CmbEstado.SelectedIndexChanged += CmbEstado_SelectedIndexChanged;
             CmbEstado.DropDownStyle = ComboBoxStyle.DropDownList;
             CmbEstado.DropDownStyle = ComboBoxStyle.DropDownList;            
@@ -133,9 +135,9 @@ namespace SisPadoca.View
             }
 
             MtbCPF.Focus();
-            BtnExcluir.Enabled = false;
-            BtnEditar.Enabled = false;
             BtnSalvar.Enabled = true;
+            HabilitarCampos(true);
+            LimparCampos(this);
         }
 
         private void BtnEditar_Click(object sender, EventArgs e)
@@ -192,6 +194,19 @@ namespace SisPadoca.View
                 if (c.HasChildren)
                     LimparCampos(c);
             }
+        }
+
+        private void HabilitarCampos(bool habilitar)
+        {
+            MtbCPF.Enabled = habilitar;
+            TxbNome.Enabled = habilitar;
+            CmbSexo.Enabled = habilitar;
+            DtpDataNasc.Enabled = habilitar;
+            MtbCelular.Enabled = habilitar;
+            TxbEmail.Enabled = habilitar;
+            MtbCEP.Enabled = habilitar;
+            CmbEstado.Enabled = habilitar;
+            CmbCidades.Enabled = habilitar;
         }
     }
 }

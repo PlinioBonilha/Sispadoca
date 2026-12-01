@@ -33,6 +33,8 @@
             TxbBusca = new TextBox();
             BtnBuscar = new Button();
             BtnFechar = new Button();
+            BtnExcluir = new Button();
+            BtnEditar = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvClientes).BeginInit();
             SuspendLayout();
             // 
@@ -61,13 +63,13 @@
             TxbBusca.Font = new Font("Tahoma", 12F);
             TxbBusca.Location = new Point(99, 24);
             TxbBusca.Name = "TxbBusca";
-            TxbBusca.Size = new Size(479, 27);
+            TxbBusca.Size = new Size(785, 27);
             TxbBusca.TabIndex = 85;
             // 
             // BtnBuscar
             // 
             BtnBuscar.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            BtnBuscar.Location = new Point(596, 24);
+            BtnBuscar.Location = new Point(899, 15);
             BtnBuscar.Name = "BtnBuscar";
             BtnBuscar.Size = new Size(93, 42);
             BtnBuscar.TabIndex = 87;
@@ -77,7 +79,7 @@
             // BtnFechar
             // 
             BtnFechar.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            BtnFechar.Location = new Point(914, 24);
+            BtnFechar.Location = new Point(899, 540);
             BtnFechar.Name = "BtnFechar";
             BtnFechar.Size = new Size(93, 42);
             BtnFechar.TabIndex = 88;
@@ -85,11 +87,35 @@
             BtnFechar.UseVisualStyleBackColor = true;
             BtnFechar.Click += BtnFechar_Click;
             // 
+            // BtnExcluir
+            // 
+            BtnExcluir.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnExcluir.Location = new Point(12, 540);
+            BtnExcluir.Name = "BtnExcluir";
+            BtnExcluir.Size = new Size(93, 42);
+            BtnExcluir.TabIndex = 89;
+            BtnExcluir.Text = "Excluir";
+            BtnExcluir.UseVisualStyleBackColor = true;
+            BtnExcluir.Click += BtnExcluir_Click;
+            // 
+            // BtnEditar
+            // 
+            BtnEditar.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnEditar.Location = new Point(139, 540);
+            BtnEditar.Name = "BtnEditar";
+            BtnEditar.Size = new Size(93, 42);
+            BtnEditar.TabIndex = 90;
+            BtnEditar.Text = "Editar";
+            BtnEditar.UseVisualStyleBackColor = true;
+            BtnEditar.Click += BtnEditar_Click;
+            // 
             // RltClientes
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1019, 522);
+            ClientSize = new Size(1019, 599);
+            Controls.Add(BtnEditar);
+            Controls.Add(BtnExcluir);
             Controls.Add(BtnFechar);
             Controls.Add(BtnBuscar);
             Controls.Add(LblBusca);
@@ -111,5 +137,7 @@
         private TextBox TxbBusca;
         private Button BtnBuscar;
         private Button BtnFechar;
+        private Button BtnExcluir;
+        private Button BtnEditar;
     }
 }

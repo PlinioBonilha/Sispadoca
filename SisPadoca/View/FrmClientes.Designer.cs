@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             BtnFechar = new Button();
-            BtnExcluir = new Button();
             BtnNovo = new Button();
             TxbNome = new TextBox();
             LblEmail = new Label();
@@ -48,7 +47,6 @@
             LblNome = new Label();
             MtbCPF = new MaskedTextBox();
             LblCPF = new Label();
-            BtnEditar = new Button();
             BtnSalvar = new Button();
             CmbCidades = new ComboBox();
             BtnListar = new Button();
@@ -64,17 +62,6 @@
             BtnFechar.Text = "Fechar";
             BtnFechar.UseVisualStyleBackColor = true;
             BtnFechar.Click += BtnFechar_Click;
-            // 
-            // BtnExcluir
-            // 
-            BtnExcluir.Font = new Font("Tahoma", 12F);
-            BtnExcluir.Location = new Point(432, 382);
-            BtnExcluir.Name = "BtnExcluir";
-            BtnExcluir.Size = new Size(100, 50);
-            BtnExcluir.TabIndex = 13;
-            BtnExcluir.Text = "Excluir";
-            BtnExcluir.UseVisualStyleBackColor = true;
-            BtnExcluir.Click += BtnExcluir_Click;
             // 
             // BtnNovo
             // 
@@ -254,21 +241,10 @@
             LblCPF.TabIndex = 53;
             LblCPF.Text = "CPF";
             // 
-            // BtnEditar
-            // 
-            BtnEditar.Font = new Font("Tahoma", 12F);
-            BtnEditar.Location = new Point(162, 382);
-            BtnEditar.Name = "BtnEditar";
-            BtnEditar.Size = new Size(100, 50);
-            BtnEditar.TabIndex = 10;
-            BtnEditar.Text = "Editar";
-            BtnEditar.UseVisualStyleBackColor = true;
-            BtnEditar.Click += btnSalvar_Click;
-            // 
             // BtnSalvar
             // 
             BtnSalvar.Font = new Font("Tahoma", 12F);
-            BtnSalvar.Location = new Point(298, 382);
+            BtnSalvar.Location = new Point(173, 382);
             BtnSalvar.Name = "BtnSalvar";
             BtnSalvar.Size = new Size(100, 50);
             BtnSalvar.TabIndex = 11;
@@ -288,7 +264,7 @@
             // BtnListar
             // 
             BtnListar.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            BtnListar.Location = new Point(298, 460);
+            BtnListar.Location = new Point(432, 382);
             BtnListar.Name = "BtnListar";
             BtnListar.Size = new Size(100, 50);
             BtnListar.TabIndex = 86;
@@ -306,7 +282,6 @@
             Controls.Add(CmbCidades);
             Controls.Add(BtnSalvar);
             Controls.Add(BtnFechar);
-            Controls.Add(BtnExcluir);
             Controls.Add(BtnNovo);
             Controls.Add(TxbNome);
             Controls.Add(LblEmail);
@@ -325,7 +300,6 @@
             Controls.Add(LblNome);
             Controls.Add(MtbCPF);
             Controls.Add(LblCPF);
-            Controls.Add(BtnEditar);
             Name = "FrmClientes";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Cadastro de Clientes";
@@ -337,7 +311,6 @@
         #endregion
 
         private Button BtnFechar;
-        private Button BtnExcluir;
         private Button BtnNovo;
         private TextBox TxbNome;
         private Label LblEmail;
@@ -356,7 +329,6 @@
         private Label LblNome;
         private MaskedTextBox MtbCPF;
         private Label LblCPF;
-        private Button BtnEditar;
         private Button BtnSalvar;
         private ComboBox CmbCidades;
         private Button BtnListar;

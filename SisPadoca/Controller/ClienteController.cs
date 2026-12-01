@@ -56,11 +56,26 @@ namespace SisPadoca.Controller
             }
         }
 
-        public string Editar(string cpf)
+        public string Editar(Cliente c)
         {
+            if (string.IsNullOrWhiteSpace(c.CPF))
+                return "CPF inválido.";
+
+            if (string.IsNullOrWhiteSpace(c.Nome))
+                return "Informe o nome do cliente!";
+
+            if (string.IsNullOrWhiteSpace(c.Cep) || c.Cep.Length < 8)
+                return "Informe o CEP do cliente!";
+
+            if (string.IsNullOrWhiteSpace(c.Celular))
+                return "Informe o celular do cliente!";
+
+            if (string.IsNullOrWhiteSpace(c.Email))
+                return "Informe o e-mail do cliente!";
+
             try
             {
-                _dao.AtualizarCliente(cpf);
+                _dao.AtualizarCliente(c);
                 return null;
             }
             catch (Exception ex)
@@ -72,5 +87,10 @@ namespace SisPadoca.Controller
         public DataTable Listar() => _dao.ListarTodos();
 
         public DataTable Buscar(string nome) => _dao.BuscarPorNome(nome);
+
+        public Cliente BuscarPorCPF(string cpf)
+        {
+            return _dao.BuscarPorCPF(cpf);
+        }
     }
 }

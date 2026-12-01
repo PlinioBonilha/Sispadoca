@@ -1,34 +1,62 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Wagner\\Desktop\\sispadoca\\",
+  "WorkspaceRootPath": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|C:\\Users\\Wagner\\Desktop\\sispadoca\\sispadoca\\view\\rltclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\rltclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\wagner\\desktop\\sispadoca\\sispadoca\\view\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|C:\\Users\\Wagner\\Desktop\\sispadoca\\sispadoca\\view\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\wagner\\desktop\\sispadoca\\sispadoca\\view\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|C:\\Users\\Wagner\\Desktop\\sispadoca\\sispadoca\\view\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\wagner\\desktop\\sispadoca\\sispadoca\\view\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\wagner\\desktop\\sispadoca\\sispadoca\\view\\rltclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\frmclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\rltclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\rltclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\frmeditarclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmeditarclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\frmeditarclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmeditarclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\model\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\model\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\rltclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\rltclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\frmeditarclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmeditarclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\sispadoca\\view\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\view\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|c:\\users\\plinio.pereira01\\desktop\\sispadoca\\sispadoca\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\sispadoca\\view\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4292CA49-FE23-5633-FDEA-18981D91731D}|SisPadoca\\SisPadoca.csproj|solutionrelative:sispadoca\\view\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,54 +66,105 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FrmPrincipal.cs",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\FrmPrincipal.cs",
-              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmPrincipal.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\FrmPrincipal.cs",
-              "RelativeToolTip": "SisPadoca\\View\\FrmPrincipal.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAswD0AAAAJAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "FrmEditarClientes.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmEditarClientes.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmEditarClientes.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmEditarClientes.cs [Projeto]",
+              "RelativeToolTip": "SisPadoca\\View\\FrmEditarClientes.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T18:32:28.114Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T16:49:05.794Z",
+              "EditorCaption": " [Projeto]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\Program.cs",
-              "RelativeDocumentMoniker": "SisPadoca\\View\\Program.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\Program.cs",
-              "RelativeToolTip": "SisPadoca\\View\\Program.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAArwAwAAAAIAAAAAAAAAA==",
+              "Title": "FrmClientes.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.Designer.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmClientes.Designer.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.Designer.cs",
+              "RelativeToolTip": "SisPadoca\\View\\FrmClientes.Designer.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAAAYwEQBAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T18:12:26.971Z",
+              "WhenOpened": "2026-12-01T16:49:58.589Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "RltClientes.cs",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs",
               "RelativeDocumentMoniker": "SisPadoca\\View\\RltClientes.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs",
               "RelativeToolTip": "SisPadoca\\View\\RltClientes.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAnwCUAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA5wDwAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T17:43:56.667Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClienteDAO.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\Model\\ClienteDAO.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\Model\\ClienteDAO.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\Model\\ClienteDAO.cs",
+              "RelativeToolTip": "SisPadoca\\Model\\ClienteDAO.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwC8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:14:52.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\Controller\\ClienteController.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\Controller\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\Controller\\ClienteController.cs",
+              "RelativeToolTip": "SisPadoca\\Controller\\ClienteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:15:36.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "FrmClientes.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmClientes.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs",
+              "RelativeToolTip": "SisPadoca\\View\\FrmClientes.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAmwIsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:07:34.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmEditarClientes.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmEditarClientes.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmEditarClientes.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmEditarClientes.cs",
+              "RelativeToolTip": "SisPadoca\\View\\FrmEditarClientes.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAowHIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:55:18.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "RltClientes.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs",
               "RelativeDocumentMoniker": "SisPadoca\\View\\RltClientes.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs [Projeto]",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\RltClientes.cs [Projeto]",
               "RelativeToolTip": "SisPadoca\\View\\RltClientes.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T17:42:53.434Z",
@@ -93,24 +172,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "FrmClientes.cs",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs",
-              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmClientes.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs",
-              "RelativeToolTip": "SisPadoca\\View\\FrmClientes.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAswEcAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "FrmEditarClientes.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmEditarClientes.Designer.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmEditarClientes.Designer.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmEditarClientes.Designer.cs",
+              "RelativeToolTip": "SisPadoca\\View\\FrmEditarClientes.Designer.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAAAPoAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T17:40:53.481Z",
+              "WhenOpened": "2026-12-01T16:50:19.549Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "FrmClientes.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs",
               "RelativeDocumentMoniker": "SisPadoca\\View\\FrmClientes.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs [Projeto]",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmClientes.cs [Projeto]",
               "RelativeToolTip": "SisPadoca\\View\\FrmClientes.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T17:40:18.179Z",
@@ -118,14 +197,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FrmPrincipal.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\sispadoca\\SisPadoca\\View\\FrmPrincipal.cs",
-              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmPrincipal.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\2\\SisPadoca\\View\\FrmPrincipal.cs [Projeto]",
-              "RelativeToolTip": "..\\2\\SisPadoca\\View\\FrmPrincipal.cs [Projeto]",
+              "DocumentIndex": 10,
+              "Title": "FrmProdutos.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmProdutos.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmProdutos.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmProdutos.cs",
+              "RelativeToolTip": "SisPadoca\\View\\FrmProdutos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T17:13:13.077Z"
+              "WhenOpened": "2026-12-01T16:09:30.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\Program.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\Program.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\Program.cs",
+              "RelativeToolTip": "SisPadoca\\View\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIA6wAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T18:12:26.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\App.config",
+              "RelativeDocumentMoniker": "SisPadoca\\App.config",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\App.config",
+              "RelativeToolTip": "SisPadoca\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-01T16:08:06.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmPrincipal.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "SisPadoca\\View\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\plinio.pereira01\\Desktop\\sispadoca\\SisPadoca\\View\\FrmPrincipal.cs [Projeto]",
+              "RelativeToolTip": "SisPadoca\\View\\FrmPrincipal.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:13:13.077Z",
+              "EditorCaption": " [Projeto]"
             }
           ]
         }

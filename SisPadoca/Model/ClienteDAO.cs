@@ -33,13 +33,26 @@ namespace SisPadoca.Model
         public int AtualizarCliente(Cliente c)
         {
             const string sql =
-                "UPDATE clientes SET nome=@nome, email=@email, celular=@celular WHERE" +
-                "cpf=@cpf";
+                "UPDATE clientes SET " +
+                "nome = @nome, " +
+                "sexo = @sexo, " +
+                "data_nasc = @data_nasc, " +
+                "celular = @celular, " +
+                "email = @email, " +
+                "cep = @cep, " +
+                "cidade = @cidade, " +
+                "estado = @estado " +
+                "WHERE cpf = @cpf";
 
                 return _db.Executar(sql,
                     new MySqlParameter("@nome", c.Nome),
-                    new MySqlParameter("@email", c.Email),
+                    new MySqlParameter("@sexo", c.Sexo),
+                    new MySqlParameter("@data_nasc", c.Data_Nasc),
                     new MySqlParameter("@celular", c.Celular),
+                    new MySqlParameter("@email", c.Email),
+                    new MySqlParameter("@cep", c.Cep),
+                    new MySqlParameter("@cidade", c.Cidade),
+                    new MySqlParameter("@estado", c.Estado),
                     new MySqlParameter("@cpf", c.CPF));
         }
 
@@ -66,6 +79,36 @@ namespace SisPadoca.Model
         internal void AtualizarCliente(string cpf)
         {
             throw new NotImplementedException();
+        }
+
+        public Cliente BuscarPorCPF(string cpf)
+        {
+            const string sql =
+                "SELECT cpf, nome, sexo, data_nasc, celular, email, cep, cidade, estado " +
+                "FROM clientes WHERE cpf = @cpf";
+
+            DataTable tabela = _db.Consultar(
+                sql,
+                new MySqlParameter("@cpf", cpf)
+            );
+
+            if (tabela.Rows.Count == 0)
+                return null;
+
+            DataRow linha = tabela.Rows[0];
+
+            return new Cliente
+            {
+                CPF = linha["cpf"].ToString(),
+                Nome = linha["nome"].ToString(),
+                Sexo = linha["sexo"].ToString(),
+                Data_Nasc = Convert.ToDateTime(linha["data_nasc"]),
+                Celular = linha["celular"].ToString(),
+                Email = linha["email"].ToString(),
+                Cep = linha["cep"].ToString(),
+                Cidade = linha["cidade"].ToString(),
+                Estado = linha["estado"].ToString()
+            };
         }
     }
 }
